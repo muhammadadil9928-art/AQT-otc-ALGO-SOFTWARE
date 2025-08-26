@@ -1,0 +1,1 @@
+# AQT-otc-ALGO-SOFTWARE
